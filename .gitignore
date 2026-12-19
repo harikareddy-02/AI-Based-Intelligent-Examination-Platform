@@ -1,0 +1,51 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# Frontend dependencies and build files
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Private uploads and local settings
+uploads/
+.vscode/
+
+# Logs and temporary files
+*.log
+backend-log.txt
+chatgpt.zip
+ocr-inspect.txt
+next_docs_list.txt
+package_status.txt
+
+# Exclude local backups and temporary files
+*.backup
+*.before-*
+add-image-preview-state.ps1
+upgrade-image-upload-ui.ps1
+upgrade-image-upload.ps1
+fibonacci.py
+git
+it
+ersyammaOneDriveDesktopinfosy*
+
+*.milestone2-backup
+
+.git_old_backup/
