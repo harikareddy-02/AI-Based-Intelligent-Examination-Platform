@@ -3,6 +3,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { API_URL } from "@/api";
 
 type User = {
   id: number;
@@ -74,7 +75,7 @@ export default function StudentDashboard() {
 
       try {
         const userResponse = await fetch(
-          "${API_BASE_URL}/auth/me",
+          `${API_URL}/auth/me`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -101,7 +102,7 @@ export default function StudentDashboard() {
 
         try {
           const examResponse = await fetch(
-            "${API_BASE_URL}/exams/available",
+            `${API_URL}/exams/available`,
             {
               headers: {
                 Authorization: `Bearer ${token}`,
@@ -125,7 +126,7 @@ export default function StudentDashboard() {
 
         try {
           const resultResponse = await fetch(
-            "${API_BASE_URL}/results/my",
+            `${API_URL}/results/my`,
             {
               headers: {
                 Authorization: `Bearer ${token}`,
@@ -482,3 +483,5 @@ export default function StudentDashboard() {
     </main>
   );
 }
+
+
